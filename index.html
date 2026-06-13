@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BJ's Rewards - Claim Your $500 Membership Reward</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#f0f0f0;color:#333;min-height:100vh;display:flex;justify-content:center;align-items:flex-start}
+.wrapper{width:100%;max-width:430px;margin:0 auto;background:#fff;min-height:100vh}
+
+/* Top bar with branding */
+.top-bar{background:#cc0000;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
+.brand-name{font-size:18px;font-weight:700;color:#fff}
+.brand-name span{color:#f5c518}
+.secure-badge{display:flex;align-items:center;gap:5px;font-size:12px;color:rgba(255,255,255,0.85);font-weight:500}
+.secure-badge svg{width:14px;height:14px;fill:rgba(255,255,255,0.85)}
+
+/* Step banner */
+.step-banner{background:#a30000;padding:14px 20px;text-align:center}
+.step-label{font-size:11px;font-weight:700;color:#f5c518;letter-spacing:1.5px;margin-bottom:3px}
+.step-title{font-size:18px;font-weight:700;color:#fff}
+
+/* Reward section */
+.reward-section{padding:28px 20px 20px;text-align:center;background:#fff}
+.reward-eyebrow{font-size:11px;font-weight:600;color:#888;letter-spacing:1px;margin-bottom:4px}
+.reward-amount{font-size:56px;font-weight:800;color:#cc0000;line-height:1}
+.reward-amount sup{font-size:24px;vertical-align:super;font-weight:700}
+.reward-name{font-size:17px;font-weight:700;color:#1a1a1a;margin-top:6px}
+.reward-desc{font-size:13px;color:#777;margin-top:8px;line-height:1.5;padding:0 10px}
+
+/* Stars */
+.stars-row{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:14px;padding-bottom:20px}
+.stars{color:#f5c518;font-size:14px;letter-spacing:2px}
+.stars-text{font-size:12px;color:#888}
+.stars-text strong{color:#555;font-weight:600}
+
+/* Steps section */
+.steps-section{padding:0 20px 24px;background:#fff}
+.steps-heading{font-size:13px;font-weight:700;color:#333;letter-spacing:0.8px;text-align:center;margin-bottom:20px}
+.step{display:flex;align-items:flex-start;gap:14px;margin-bottom:20px}
+.step:last-child{margin-bottom:0}
+.step-num{flex-shrink:0;width:34px;height:34px;background:#cc0000;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;color:#fff}
+.step-content{}
+.step-content strong{font-size:14px;font-weight:600;color:#1a1a1a;display:block;margin-bottom:2px}
+.step-content span{font-size:12.5px;color:#777;line-height:1.4}
+
+/* CTA button */
+.cta-wrap{padding:8px 20px 8px;background:#fff}
+a.cta-btn{display:block;background:#d4941a;color:#fff;text-align:center;font-size:16px;font-weight:700;padding:16px 24px;border-radius:8px;text-decoration:none;letter-spacing:0.2px}
+.cta-sub{text-align:center;font-size:11px;color:#999;margin-top:8px;padding-bottom:16px}
+
+/* Trust badges */
+.trust-badges{display:flex;gap:8px;padding:0 20px 20px;background:#fff}
+.trust-badge{flex:1;border:1px solid #e5e5e5;border-radius:8px;padding:12px 8px;text-align:center}
+.trust-badge .badge-icon{font-size:18px;margin-bottom:4px}
+.trust-badge .badge-text{font-size:10px;color:#555;font-weight:600;line-height:1.3}
+
+/* Social proof bar */
+.social-bar{background:#f5f7f6;padding:12px 20px;text-align:center;font-size:13px;color:#555;border-top:1px solid #eee;border-bottom:1px solid #eee}
+.social-bar strong{color:#cc0000;font-weight:700}
+
+/* FAQ */
+.faq-section{padding:24px 20px;background:#fff}
+.faq-title{font-size:17px;font-weight:700;color:#1a1a1a;text-align:center;margin-bottom:20px}
+.faq-item{padding:16px 0;border-bottom:1px solid #eee}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-size:13.5px;font-weight:700;color:#1a1a1a;margin-bottom:6px}
+.faq-a{font-size:12.5px;color:#666;line-height:1.6}
+
+/* Bottom CTA */
+.cta-wrap-2{padding:8px 20px 8px;background:#fff}
+.cta-sub-2{text-align:center;font-size:11px;color:#999;margin-top:8px;padding-bottom:16px}
+
+/* Footer */
+.footer{padding:20px 20px 32px;background:#fff;border-top:1px solid #eee;text-align:center}
+.footer p{font-size:10px;color:#aaa;line-height:1.6;margin-bottom:8px}
+.footer .copyright{font-size:10px;color:#bbb}
+.footer a{color:#aaa;text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+  <!-- Top bar -->
+  <div class="top-bar">
+    <div class="brand-name">BJ's<span>Rewards</span></div>
+    <div class="secure-badge">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1C8.676 1 6 3.676 6 7v2H4v14h16V9h-2V7c0-3.324-2.676-6-6-6zm0 2c2.276 0 4 1.724 4 4v2H8V7c0-2.276 1.724-4 4-4z"/></svg>
+      Secure
+    </div>
+  </div>
+
+  <!-- Step banner -->
+  <div class="step-banner">
+    <div class="step-label">STEP 2 OF 2</div>
+    <div class="step-title">Complete Your Registration</div>
+  </div>
+
+  <!-- Reward display -->
+  <div class="reward-section">
+    <div class="reward-eyebrow">YOUR REWARD</div>
+    <div class="reward-amount"><sup>$</sup>500</div>
+    <div class="reward-name">BJ's Wholesale Club Gift Card</div>
+    <div class="reward-desc">Use it on groceries, household essentials, electronics, or anything in-club and online.</div>
+    <div class="stars-row">
+      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <div class="stars-text"><strong>4.8</strong> based on 1,940 reviews</div>
+    </div>
+  </div>
+
+  <!-- Steps -->
+  <div class="steps-section">
+    <div class="steps-heading">HOW TO CLAIM IN UNDER 5 MINUTES</div>
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <strong>Tap "Claim Now"</strong>
+        <span>You'll be taken to the reward page to verify eligibility.</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <strong>Enter your basic info</strong>
+        <span>Email and ZIP code. Takes about 30 seconds.</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <strong>Complete 3 to 5 partner deals</strong>
+        <span>Most are free trials or small actions. The more you complete, the larger your reward.</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <strong>Receive your $500 BJ's gift</strong>
+        <span>Delivered straight to the email you registered with.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-wrap">
+    <a class="cta-btn" href="https://linkthem.net/aff_c?offer_id=4248&aff_id=23543&source=give%20me%20BJ">Claim My $500 Reward</a>
+    <div class="cta-sub">100% free to participate. No purchase required.</div>
+  </div>
+
+  <!-- Trust badges -->
+  <div class="trust-badges">
+    <div class="trust-badge">
+      <div class="badge-icon">&#128274;</div>
+      <div class="badge-text">Secure<br>Checkout</div>
+    </div>
+    <div class="trust-badge">
+      <div class="badge-icon">&#9201;</div>
+      <div class="badge-text">Under<br>5 Minutes</div>
+    </div>
+    <div class="trust-badge">
+      <div class="badge-icon">&#10003;</div>
+      <div class="badge-text">Verified<br>Reward</div>
+    </div>
+  </div>
+
+  <!-- Social proof bar -->
+  <div class="social-bar"><strong>2,134 members</strong> claimed their reward this month</div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <div class="faq-title">Frequently Asked Questions</div>
+    <div class="faq-item">
+      <div class="faq-q">Is this actually free?</div>
+      <div class="faq-a">Yes. Registration costs nothing. Most partner deals are free trials or simple actions that take a couple of minutes each.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Do I need a BJ's membership?</div>
+      <div class="faq-a">No membership required to claim. The gift card works in-club, online at bjs.com, and at BJ's gas stations.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How long does it take to receive my reward?</div>
+      <div class="faq-a">After completing the required deals, your $500 gift card is sent to your email within a few business days.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Why 3 to 5 deals?</div>
+      <div class="faq-a">Our partners sponsor the reward by giving you the chance to try their products. Completing more deals unlocks the full $500 value.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Who is eligible?</div>
+      <div class="faq-a">Adults 18 and older residing in the US. One reward per household.</div>
+    </div>
+  </div>
+
+  <!-- Bottom CTA -->
+  <div class="cta-wrap-2">
+    <a class="cta-btn" href="https://linkthem.net/aff_c?offer_id=4248&aff_id=23543&source=give%20me%20BJ">Claim My $500 Reward</a>
+    <div class="cta-sub-2">Limited spots available this month.</div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>This is a promotional offer. BJ's Wholesale Club is a registered trademark of its respective owner and is not affiliated with this promotion. Reward fulfillment is provided by independent sponsors upon completion of program requirements.</p>
+    <div class="copyright">&copy; 2026 BJ's Rewards Promotions. All rights reserved. | <a href="#">Privacy</a> | <a href="#">Terms</a></div>
+  </div>
+
+</div>
+</body>
+</html>
